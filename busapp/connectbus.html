@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link rel="stylesheet" type="text/css" href="css/landing.css">
+    <link rel="stylesheet" href="css/nav.css">
+    <style>
+        table, th, td {
+            border: 1px solid black;
+            border-collapse: collapse;
+            padding: 4px;
+        }
+        table{
+            width: 100%;
+            background: antiquewhite;
+            color: slategrey;
+    text-decoration: none;
+    padding: 12px 18px;
+    font-weight: bold;
+        }
+        .route{
+            background: rgb(7, 241, 7);
+            color: white;
+        }
+        .delete{
+            background: rgb(241, 7, 7);
+            color: white;
+        }
+    </style> 
+</head>
+<body>
+ <header>
+		<img src="assets/logo.png" alt="logo" height="80px">
+		<h3>available buses</h3>
+	</header>
+    <div class="navbar">
+        <a href="" class="active">Dashboard</a>
+        <a href="#"> Connect bus</a>
+        <a href="addbus.html">Add bus</a>
+        <a href="addroute.html">Add route</a>
+        <a href="addpoint.html">Add point</a>
+    </div>
+    <div>
+        <label for="selectbus">select bus</label>
+        <select name="" id="selectbus">
+            <option value="">UBG 0001A</option>
+            <option value="">UBG 0002A</option>
+            <option value="">UBG 0003A</option>
+        </select>
+        <label for="selectroute">select route</label>
+        <select name="" id="selectroute">
+            <option value="">Kampala - Jinja</option>
+            <option value="">Jinja - Mbarara</option>
+            <option value="">Mbarara - Kampala</option>
+        </select>
+        <button id="btnconnect">Connect</button>
+    </div>
+    <table>
+        <thead>
+            <tr>
+                <th>Count</th>
+                <th>Bus</th>
+                <th>Route</th>
+                <th>Status</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody id="busroutelist">
+            <!-- Rows will be populated by JavaScript -->
+        </tbody>
+    </table>
+    <footer>
+		<center>
+			busapp &copy; 2026 all rights reserved &trade;
+		</center>
+	</footer>
+     <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+     <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-auth.js"></script>
+     <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-database.js"></script>
+        <script src="js/config.js"></script>
+    <script src="js/connectbus.js"></script>
+</body>
+</html>

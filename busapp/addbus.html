@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" type="text/css" href="css/landing.css">
+     <link rel="stylesheet" href="css/nav.css">
+    <style>
+        table, th, td {
+            border: 1px solid black;
+            border-collapse: collapse;
+            padding: 4px;
+        }
+        table{
+            width: 100%;
+            background: antiquewhite;
+            color: slategrey;
+    text-decoration: none;
+    padding: 12px 18px;
+    font-weight: bold;
+        }
+        .route{
+            background: rgb(7, 241, 7);
+            color: white;
+        }
+        .delete{
+            background: rgb(241, 7, 7);
+            color: white;
+        }
+    </style> 
+</head>
+<body>
+    <header>
+		<img src="assets/logo.png" alt="logo" height="80px">
+		<h3>available buses</h3>
+	</header>
+     <div class="navbar">
+        <a href="" class="active">Dashboard</a>
+        <a href="connectbus.html"> Connect bus</a>
+        <a href="addbus.html">Add bus</a>
+        <a href="addroute.html">Add route</a>
+        <a href="addpoint.html">Add point</a>
+    </div>
+    <div>
+        <label for="">Enter bus number</label><input type="text" placeholder="Eg.UBG 0001A" id="txtbusnumber">
+        <label for="">Enter bus capacity</label><input type="text" placeholder="Eg.39" id="txtcapacity">
+        <button id="btnaddbus">Add new bus</button>
+    </div>
+    <div>
+     <table>
+        <thead>
+         <th> Count</th>
+         <th>Bus Number</th>
+         <th>Bus Capacity</th>  
+         <th>Action</th>
+        </thead>
+        <tbody id="buslist">
+           <tr>
+          <td> 1 </td>
+          <td> UBG 334L</td>
+          <td> 37 </td>
+          <td>
+            <button class="delete">Delete</button>
+            <button class="route">Add Route</button>
+            <button>Update</button>
+          </td>
+        </tr>  
+        </tbody>
+     </table>
+    </div>
+    <footer>
+		<center>
+			busapp &copy; 2026 all rights reserved &trade;
+		</center>
+	</footer>
+     <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+     <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-auth.js"></script>
+     <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-database.js"></script>
+        <script src="js/config.js"></script>
+    <script src="js/addbus.js"></script>
+</body>
+</html>

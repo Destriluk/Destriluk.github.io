@@ -1,0 +1,18 @@
+.navbar{
+    background: black;
+    padding: 12px 24px;
+}
+.navbar a{
+    color: slategrey;
+    text-decoration: none;
+    padding: 12px 18px;
+    font-weight: bold;
+}
+.navbar a:hover{
+    background: darkcyan;
+    color: #342;
+}
+.navbar a.active{
+    background: darkcyan;
+    color: #342;
+}
