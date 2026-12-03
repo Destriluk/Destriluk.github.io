@@ -22,3 +22,8 @@ loginbtn.addEventListener("click", function(event) {
         });
     }
 });
+let btnforgotpassword = document.getElementById("btnforgotpassword");
+btnforgotpassword.addEventListener("click", function(event) {
+    event.preventDefault(); // Prevent form submission
+    window.location.href = "reset.html"; // Redirect to the forgot password page
+});

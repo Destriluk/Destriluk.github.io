@@ -13,3 +13,12 @@ const firebaseConfig = {
 firebase.initializeApp(firebaseConfig);
 const auth = firebase.auth();
 console.log("Firebase initialized successfully.");
+function logout() {
+    auth.signOut().then(() => {
+        // Sign-out successful.
+        window.location.href = "login.html"; // Redirect to the login page after logout
+    }).catch((error) => {
+        // An error happened.
+        console.error("Error signing out:", error);
+    });
+}

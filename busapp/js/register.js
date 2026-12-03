@@ -25,6 +25,7 @@ registerbtn.addEventListener("click", function(event) {
                     createdAt: new Date().toISOString(),
                     status: "active"
                 });
+                window.location.href = "login.html"; // Redirect to the login page after successful registration
             })
             .catch((error) => {
                 // Handle registration error
