@@ -6,6 +6,7 @@
     <title>Document</title>
     <link rel="stylesheet" type="text/css" href="css/landing.css">
 	 <link rel="stylesheet" href="css/nav.css">
+     <link rel="stylesheet" href="css/register.css">
 </head>
 <body>
     <header>
@@ -16,24 +17,29 @@
         <a href="login.html">Login</a>
         <a href="register.html">Register</a>
     </div>
-    <div>
+    <div class="register-container">
         <h1>Register</h1>
-        <div>
+        <div class="glassmorphism">
             <label for="firstname">First Name :</label>
+            <br>
             <input type="text" id="firstname" name="name" required>
-            <br><br>
+            <br>
             <label for="lastname">Last Name:</label>
+            <br>
             <input type="text" id="lastname" name="name" required>
-            <br><br>
+            <br>
             <label for="email">Email:</label>
+            <br>
             <input type="email" id="email" name="email" required>
-            <br><br>
+            <br>
             <label for="password">Password:</label>
+            <br>
             <input type="password" id="password" name="password" required>
-            <br><br>
+            <br>
              <label for="confirmpassword">Confirm password:</label>
-            <input type="confirmpassword" id="confirmpassword" name="confirmpassword" required>
-            <br><br>
+            <br>
+            <input type="password" id="confirmpassword" name="confirmpassword" required>
+            <br>
             <button id="registerbtn">Register</button>
             <br><br>
             <a href="login.html">I already have an account,Login now</a>

@@ -4,7 +4,7 @@
 	box-sizing: border-box;
 }
 body{
-	background: bisque;
+	background: #f4f6f9;
 	min-height: 100vh;
 	display: flex;
 	flex-direction: column;
@@ -23,7 +23,7 @@ header{
 	justify-content: center;
 	align-items: center;
 	text-align: center;
-	color: chartreuse;
+	color: #111827;
 	font-size: 45px;
 	margin-bottom: 10px;
 }
