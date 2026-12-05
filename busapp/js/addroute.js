@@ -67,7 +67,6 @@ function deleteRoute(routeId) {
 auth.onAuthStateChanged(function(user) {
     if (user) {
         // User is signed in, redirect to dashboard
-        window.location.href = "addroute.html";
     } else {
         window.location.href = "login.html"; // Redirect to login page if not signed in
     }

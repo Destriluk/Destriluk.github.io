@@ -1,45 +1,81 @@
+.login-container,
 .register-container {
-    background: rgba(255, 255, 255, 0.2);
-    backdrop-filter: blur(10px);
-    border-radius: 10px;
-    padding: 20px;
-    margin: 20px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    text-align:center center;
+  flex: 1;
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center; /* Fixed invalid 'center center' */
 }
-.glassmorphism button {
-    background: #0d6efd;
-    color: white;
-    border: none;
-    padding: 10px 20px;
-    border-radius: 5px;
-    cursor: pointer;
-    font-size: 16px;
-    transition: background 0.3s;
-    width: 300px;
+
+.login-container h1,
+.register-container h1 {
+  margin-bottom: 16px;
+  font-size: 32px;
+  color: #ffffff;
 }
-.glassmorphism button:hover {
-    background: #0b5ed7;
+
+.glassmorphism {
+  background: rgba(255, 255, 255, 0.16);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 16px;
+  padding: 28px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  text-align: left;
+  width: 100%;
+  max-width: 380px;
 }
+
+.glassmorphism br {
+  display: none;
+}
+
+.glassmorphism label {
+  margin-bottom: 6px;
+}
+
 .glassmorphism input {
-    width: 300px;
-    padding: 10px;
-    margin-bottom: 15px;
-    border: none;
-    border-radius: 5px;
-    background: rgba(47, 48, 134, 0.3);
-    color: #000;
+  width: 100%;
+  padding: 11px 14px;
+  margin-bottom: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.18);
+  color: #ffffff; /* Readable on dark glass */
 }
-footer {
-    background: #111;
-    color: white;
-    padding: 15px;
-    text-align: center;
-    position: fixed;
-    bottom: 0;
-    width: 100%;
-    margin-top: 10px;
+
+.glassmorphism button {
+  width: 100%;
+  padding: 11px 20px;
+  margin-top: 6px;
+  border-radius: 8px;
+}
+
+#btnforgotpassword {
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+#btnforgotpassword:hover {
+  background: rgba(255, 255, 255, 0.28);
+}
+
+.glassmorphism a {
+  color: #7dd3fc;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  text-align: center;
+  margin-top: 14px;
+}
+
+.glassmorphism a:hover {
+  color: #ffffff;
+  text-decoration: underline;
 }

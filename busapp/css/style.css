@@ -1,224 +1,130 @@
 /* =========================================
-   1. RESET & BASE LAYOUT
+   1. FROSTED DATA TABLES
    ========================================= */
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-body {
-  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
-  background: #f4f6f9; /* Upgraded from bisque for clean contrast */
-  color: #1f2937;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  line-height: 1.5;
-}
-
-/* =========================================
-   2. HEADER & NAVBAR (Merged & Aligned)
-   ========================================= */
-header {
-  background: #ffffff;
-  color: #374151;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 15px;
-  padding: 12px 24px;
-  border-bottom: 1px solid #e5e7eb;
-}
-
-header img {
-  height: 40px;
-  width: auto;
-}
-
-.navbar {
-  background: #111827; /* Deep slate-black */
-  padding: 12px 24px;
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 8px;
-}
-
-.navbar a {
-  color: #cbd5e1;
-  text-decoration: none;
-  padding: 10px 16px;
-  font-weight: 600;
-  border-radius: 6px;
-  transition: background 0.2s, color 0.2s;
-}
-
-.navbar a:hover,
-.navbar a.active {
-  background: #0e7490; /* Clean darkcyan upgrade */
-  color: #ffffff;      /* High-contrast white text */
-}
-
-/* =========================================
-   3. HERO SECTION & SEARCH BOX
-   ========================================= */
-.main {
-  flex: 1;
-  padding: 40px 20px;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  text-align: center;
-}
-
-.main h1 {
-  color: #0d6efd;
-  font-size: 42px;
-  margin-bottom: 10px;
-}
-
-.main p {
-  color: #4b5563;
-  font-size: 18px;
-  margin-bottom: 24px;
-}
-
-.search-box {
-  background: #ffffff;
-  padding: 24px;
-  border-radius: 15px;
-  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.12);
-  display: flex;
-  gap: 12px;
-  flex-wrap: wrap;
-  justify-content: center;
-  align-items: center;
-  width: 100%;
-  max-width: 850px;
-  margin: 0 auto 30px auto;
-}
-
-/* =========================================
-   4. INPUTS, SELECTS & BUTTONS
-   ========================================= */
-input,
-select {
-  padding: 12px 14px;
-  border: 1px solid #cbd5e1;
-  border-radius: 8px;
-  font-size: 15px;
-  background: #ffffff;
-  outline: none;
-  min-width: 180px;
-  transition: border-color 0.2s, box-shadow 0.2s;
-}
-
-input:focus,
-select:focus {
-  border-color: #0d6efd;
-  box-shadow: 0 0 0 3px rgba(13, 110, 253, 0.15);
-}
-
-button,
-input[type="submit"] {
-  padding: 12px 20px;
-  border: none;
-  border-radius: 8px;
-  background: #0d6efd;
-  color: #ffffff;
-  cursor: pointer;
-  font-size: 16px;
-  font-weight: 600;
-  transition: background 0.2s, transform 0.1s;
-}
-
-button:hover,
-input[type="submit"]:hover {
-  background: #084398;
-}
-
-button:active {
-  transform: scale(0.98);
-}
-
-/* =========================================
-   5. AUTH FORMS (Login, Register, Reset)
-   ========================================= */
-form:not(.search-box) {
-  background: #ffffff;
-  padding: 28px;
-  border-radius: 12px;
-  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
-  width: 100%;
-  max-width: 420px;
-  margin: 30px auto;
-  text-align: left;
-}
-
-/* =========================================
-   6. ADMIN & BUS TABLES
-   ========================================= */
-table {
+body > div:has(table),
+body > table,
+.main > table {
   width: 92%;
   max-width: 1050px;
-  margin: 24px auto;
-  border-collapse: collapse;
-  background: #ffffff;
-  border-radius: 12px;
+  margin: 12px auto 32px auto;
+  border-radius: 15px;
   overflow: hidden;
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  color: #ffffff;
 }
 
 th {
-  background: #111827;
-  color: #ffffff;
+  background: rgba(15, 23, 42, 0.6);
+  color: #f1f5f9;
   padding: 14px 16px;
   text-align: left;
-  font-size: 14px;
+  font-size: 13px;
   text-transform: uppercase;
   letter-spacing: 0.04em;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
 }
 
 td {
   padding: 12px 16px;
-  border-bottom: 1px solid #e5e7eb;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
   font-size: 15px;
+  text-align: left;
 }
 
-tr:hover td {
-  background: #f8fafc;
+tbody tr:hover td {
+  background: rgba(255, 255, 255, 0.1);
 }
 
-/* Action links inside tables (Book Now, Delete, Update) */
-td a {
-  display: inline-block;
-  padding: 6px 12px;
-  border-radius: 6px;
-  text-decoration: none;
-  font-size: 14px;
-  font-weight: 600;
-  background: #0d6efd;
-  color: #ffffff;
-  margin-right: 4px;
-}
-
-td a:hover {
-  background: #084398;
+th:last-child,
+td:last-child {
+  text-align: right;
+  white-space: nowrap;
 }
 
 /* =========================================
-   7. FOOTER
+   2. TABLE ACTION BUTTONS (.route & .delete)
    ========================================= */
-footer {
-  background: #111827;
-  color: #9ca3af;
-  text-align: center;
-  padding: 16px;
-  margin-top: auto;
-  font-size: 14px;
+td button {
+  padding: 6px 12px;
+  font-size: 13px;
+  margin-left: 4px;
 }
+
+.route {
+  background: rgba(22, 163, 74, 0.85);
+  border-color: rgba(134, 239, 172, 0.45);
+  color: #ffffff;
+}
+
+.route:hover {
+  background: #15803d;
+}
+
+.delete {
+  background: rgba(220, 38, 38, 0.85);
+  border-color: rgba(252, 165, 165, 0.45);
+  color: #ffffff;
+}
+
+.delete:hover {
+  background: #b91c1c;
+}
+
+/* =========================================
+   3. RESET PASSWORD PAGE (reset.html)
+   ========================================= */
+body > h1 {
+  text-align: center;
+  margin: 36px auto 16px auto;
+  font-size: 32px;
+  color: #ffffff;
+}
+
+body > h1 + div {
+  background: rgba(255, 255, 255, 0.16);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 16px;
+  padding: 28px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+  width: 92%;
+  max-width: 380px;
+  margin: 0 auto 40px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+body > h1 + div br {
+  display: none;
+}
+
+body > h1 + div input,
+body > h1 + div button {
+  width: 100%;
+}
+
+body > h1 + div a {
+  color: #7dd3fc;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  text-align: center;
+  margin-top: 8px;
+}
+
+body > h1 + div a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
