@@ -14,20 +14,24 @@
         <img src="assets/logo.png" alt="logo" height="80px">
     </header>
     <div class="navbar">
-        <a href="dashboard.html">Dashboard</a>
         <a href="connectbus.html">Connect bus</a>
         <a href="addbus.html" class="active">Add bus</a>
         <a href="addroute.html">Add route</a>
         <a href="addpoint.html">Add point</a>
         <a href="#" onclick="logout()">Logout</a>
     </div>
+    <center>
     <div class="login-container">
         <label for="txtbusnumber">Enter bus number</label>
         <input type="text" placeholder="Eg.UBG 0001A" id="txtbusnumber">
+        <br><br>
         <label for="txtcapacity">Enter bus capacity</label>
         <input type="text" placeholder="Eg.39" id="txtcapacity">
+        <br><br>
         <button id="btnaddbus">Add new bus</button>
     </div>
+    </center>
+    <br>
     <div>
         <table>
             <thead>

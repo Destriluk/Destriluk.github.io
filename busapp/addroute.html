@@ -15,28 +15,32 @@
 		<img src="assets/logo.png" alt="logo" height="80px">
 	</header>
      <div class="navbar">
-        <a href="dashboard.html">Dashboard</a>
         <a href="connectbus.html"> Connect bus</a>
         <a href="addbus.html">Add bus</a>
         <a href="addroute.html" class="active">Add route</a>
         <a href="addpoint.html">Add point</a>
         <a href="#" onclick="logout()">Logout</a>
     </div>
-    <div>
+   <center>
+     <div>
         <label for="">Start point</label>
           <select name="" id="selectfrom">
             <option value="">Kampala</option>
             <option value="">Jinja</option>
             <option value="">Mbarara</option>
         </select>
+        <br><br>
         <label for="">Destination</label>
         <select name="" id="selectto">
             <option value="">Kampala</option>
             <option value="">Jinja</option>
             <option value="">Mbarara</option>
         </select>
+        <br><br>
         <button id="btnaddroute">Add new route</button>
     </div>
+    </center>
+    <br>
      <div>
      <table >
         <thead>

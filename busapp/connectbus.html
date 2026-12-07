@@ -15,13 +15,13 @@
 		<img src="assets/logo.png" alt="logo" height="80px">
 	</header>
     <div class="navbar">
-        <a href="dashboard.html">Dashboard</a>
         <a href="connectbus.html" class="active">Connect bus</a>
         <a href="addbus.html">Add bus</a>
         <a href="addroute.html">Add route</a>
         <a href="addpoint.html">Add point</a>
         <a href="#" onclick="logout()">Logout</a>
     </div>
+    <center>
     <div>
         <label for="selectbus">select bus</label>
         <select name="" id="selectbus">
@@ -29,14 +29,17 @@
             <option value="">UBG 0002A</option>
             <option value="">UBG 0003A</option>
         </select>
+        <br><br>
         <label for="selectroute">select route</label>
         <select name="" id="selectroute">
             <option value="">Kampala - Jinja</option>
             <option value="">Jinja - Mbarara</option>
             <option value="">Mbarara - Kampala</option>
         </select>
+        <br><br>
         <button id="btnconnect">Connect</button>
     </div>
+    </center>
     <table>
         <thead>
             <tr>
