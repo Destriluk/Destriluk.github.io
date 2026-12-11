@@ -24,8 +24,6 @@ firebase.database().ref('points/').on('value', (snapshot) => {
                 <td> ${points[point].point} </td>
                 <td>
                     <button class="delete" onclick="deletePoint('${point}')">Delete</button>
-                    <button class="route">Add Route</button>
-                    <button>Update</button>
                 </td>
             </tr>
         `

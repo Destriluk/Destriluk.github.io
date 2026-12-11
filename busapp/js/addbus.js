@@ -31,8 +31,6 @@ firebase.database().ref('buses/').on('value', (snapshot) => {
                 <td> ${buses[bus].capacity} </td>
                 <td>
                     <button class="delete" onclick="deleteBus('${bus}')">Delete</button>
-                    <button class="route">Add Route</button>
-                    <button>Update</button>
                 </td>
             </tr>
         `

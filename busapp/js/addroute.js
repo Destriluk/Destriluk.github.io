@@ -49,7 +49,6 @@ firebase.database().ref('routes/').on('value', (snapshot) => {
                 <td> ${routes[route].to} </td>
                 <td>
                     <button class="delete" onclick="deleteRoute('${route}')">Delete</button>
-                    <button>Update</button>
                 </td>
             </tr>
         `

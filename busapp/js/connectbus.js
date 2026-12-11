@@ -48,12 +48,18 @@ firebase.database().ref('busroutes/').on('value', (snapshot) => {
                 <td> ${busroutes[busroute].status} </td>
                 <td>
                     <button class="delete" onclick="deleteBusRoute('${busroute}')">Delete</button>
-                    <button class="delete"> Close </button>
                 </td>
             </tr>
         `
     }
 })
+function deleteBusRoute(busrouteId) {
+    if(!confirm('Are you sure you want to delete this bus route?')) {
+        return;   
+    }   
+    firebase.database().ref('busroutes/' + busrouteId).remove()
+    alert('Bus route deleted successfully')
+}
 auth.onAuthStateChanged(function(user) {
     if (user) {
         // User is signed in, redirect to dashboard
